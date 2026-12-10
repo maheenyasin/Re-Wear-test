@@ -1,414 +1,149 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-    <title>Shop All | ReWear</title>
-
-    <link rel="stylesheet" href="style.css">
-    <link rel="stylesheet" href="products.css">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Shop | ReWear</title>
+<meta name="description" content="Browse pre-loved clothes on ReWear.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Fraunces:wght@600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
 </head>
-
 <body>
-
-    
 <header class="site-header">
-    <div class="wrap">
-
-        <a class="logo" href="index.html" aria-label="ReWear home">
-
-            <svg viewBox="0 0 32 32"
-                 fill="none"
-                 stroke="#1b2540"
-                 stroke-width="2.4"
-                 stroke-linecap="round"
-                 stroke-linejoin="round"
-                 aria-hidden="true">
-
-                <path d="M16 9a3 3 0 1 0-3-3"/>
-                <path d="M16 9v3L3 22a1.5 1.5 0 0 0 1 2.6h24a1.5 1.5 0 0 0 1-2.6L16 12"/>
-
-            </svg>
-
-            Re<span>Wear</span>
-
-        </a>
-
-        <nav aria-label="Main navigation">
-            <ul>
-                <li><a href="index.html">Home</a></li>
-                <li><a href="shop.html">Shop</a></li>
-                <li><a href="about.html">About Us</a></li>
-                <li><a href="contact.html">Contact Us</a></li>
-                <li><a href="faq.html">FAQs</a></li>
-            </ul>
-        </nav>
-
-    </div>
+  <div class="wrap">
+    <a class="logo" href="index.html" aria-label="ReWear home">
+      <svg viewBox="0 0 32 32" fill="none" stroke="#1b2540" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 9a3 3 0 1 0-3-3"/><path d="M16 9v3L3 22a1.5 1.5 0 0 0 1 2.6h24a1.5 1.5 0 0 0 1-2.6L16 12"/></svg>
+      Re<span>Wear</span>
+    </a>
+    <nav aria-label="Main navigation">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="shop.html" aria-current="page">Shop</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="contact.html">Contact Us</a></li>
+        <li><a href="faq.html">FAQs</a></li>
+        <li><a href="cart.html">Cart</a></li>
+        <li><a href="wishlist.html">Wishlist</a></li>
+      </ul>
+    </nav>
+  </div>
 </header>
 
-
-    <main class="wrap">
-        <section class="page-title">
-            <p>GIVE CLOTHES A SECOND LIFE</p>
-            <h1>Shop All</h1>
-            <p>
-                Discover affordable pre-loved fashion.
-                Find your next favourite piece at ReWear.
-            </p>
-        </section>
-
-        <section class="filters">
-            <button class="chip active" data-filter="all">All Products</button>
-            <button class="chip" data-filter="women">Women</button>
-            <button class="chip" data-filter="men">Men</button>
-            <button class="chip" data-filter="accessories">Accessories</button>
-        </section>
-
-        <section class="products">
-            <!-- WOMEN'S COLLECTION: 6 PRODUCTS -->
-            <article class="product" data-category="women">
-                <div class="pic">
-                    <img src="images\floralblouse.jpg"
-                         class="product-image"
-                         alt="Floral blouse">
-                </div>
-                <div class="meta">
-                    <h3>Floral Blouse</h3>
-                    <p>Women's Collection</p>
-                    <div class="price">Rs 1,200</div>
-                    <button class="btn add-cart">Add to Cart</button>
-                </div>
-            </article>
-
-
-            <article class="product" data-category="women">
-                <div class="pic">
-                    <img src="images\denimjeans.jpg"
-                         class="product-image"
-                         alt="Denim jeans">
-                </div>
-                <div class="meta">
-                    <h3>Denim Jeans</h3>
-                    <p>Women's Collection</p>
-                    <div class="price">Rs 1,800</div>
-                    <button class="btn add-cart">Add to Cart</button>
-                </div>
-            </article>
-
-
-            <article class="product" data-category="women">
-                <div class="pic">
-                    <img src="images\summerdress.jpg"
-                         class="product-image"
-                         alt="Summer dress">
-                </div>
-                <div class="meta">
-                    <h3>Summer Dress</h3>
-                    <p>Women's Collection</p>
-                    <div class="price">Rs 2,200</div>
-                    <button class="btn add-cart">Add to Cart</button>
-                </div>
-            </article>
-
-
-            <article class="product" data-category="women">
-                <div class="pic">
-                    <img src="images\cottonkurta.jpg"
-                         class="product-image"
-                         alt="Cotton kurta">
-                </div>
-                <div class="meta">
-                    <h3>Cotton Kurta</h3>
-                    <p>Women's Collection</p>
-                    <div class="price">Rs 1,500</div>
-                    <button class="btn add-cart">Add to Cart</button>
-                </div>
-            </article>
-
-
-            <article class="product" data-category="women">
-                <div class="pic">
-                    <img src="images\pleatedskirt.jpg"
-                         class="product-image"
-                         alt="Pleated skirt">
-                </div>
-                <div class="meta">
-                    <h3>Pleated Skirt</h3>
-                    <p>Women's Collection</p>
-                    <div class="price">Rs 950</div>
-                    <button class="btn add-cart">Add to Cart</button>
-                </div>
-            </article>
-
-
-            <article class="product" data-category="women">
-                <div class="pic">
-                    <img src="images\whitetop.jpg"
-                         class="product-image"
-                         alt="White top">
-                </div>
-                <div class="meta">
-                    <h3>White Top</h3>
-                    <p>Women's Collection</p>
-                    <div class="price">Rs 850</div>
-                    <button class="btn add-cart">Add to Cart</button>
-                </div>
-            </article>
-            <!-- MEN'S COLLECTION: 6 PRODUCTS -->
-            <article class="product" data-category="men">
-                <div class="pic">
-                    <img src="images\casualshirt.jpg"
-                         class="product-image"
-                         alt="Casual shirt">
-                </div>
-                <div class="meta">
-                    <h3>Casual Shirt</h3>
-                    <p>Men's Collection</p>
-                    <div class="price">Rs 1,300</div>
-                    <button class="btn add-cart">Add to Cart</button>
-                </div>
-            </article>
-
-
-            <article class="product" data-category="men">
-                <div class="pic">
-                    <img src="images\blackt.jpg"
-                         class="product-image"
-                         alt="Black T-shirt">
-                </div>
-                <div class="meta">
-                    <h3>Black T-Shirt</h3>
-                    <p>Men's Collection</p>
-                    <div class="price">Rs 700</div>
-                    <button class="btn add-cart">Add to Cart</button>
-                </div>
-            </article>
-
-
-            <article class="product" data-category="men">
-                <div class="pic">
-                    <img src="images\bluedenimjeans.jpg"
-                         class="product-image"
-                         alt="Blue denim jeans">
-                </div>
-                <div class="meta">
-                    <h3>Blue Denim Jeans</h3>
-                    <p>Men's Collection</p>
-                    <div class="price">Rs 1,900</div>
-                    <button class="btn add-cart">Add to Cart</button>
-                </div>
-            </article>
-
-
-            <article class="product" data-category="men">
-                <div class="pic">
-                    <img src="images\beigetrousers.jpg"
-                         class="product-image"
-                         alt="Beige trousers">
-                </div>
-                <div class="meta">
-                    <h3>Beige Trousers</h3>
-                    <p>Men's Collection</p>
-                    <div class="price">Rs 1,500</div>
-                    <button class="btn add-cart">Add to Cart</button>
-                </div>
-            </article>
-
-
-            <article class="product" data-category="men">
-                <div class="pic">
-                    <img src="images\denimjacket.jpg"
-                         class="product-image"
-                         alt="Denim jacket">
-                </div>
-                <div class="meta">
-                    <h3>Denim Jacket</h3>
-                    <p>Men's Collection</p>
-                    <div class="price">Rs 2,500</div>
-                    <button class="btn add-cart">Add to Cart</button>
-                </div>
-            </article>
-
-
-            <article class="product" data-category="men">
-                <div class="pic">
-                    <img src="images\casualhoodie.jpg"
-                         class="product-image"
-                         alt="Casual hoodie">
-                </div>
-                <div class="meta">
-                    <h3>Casual Hoodie</h3>
-                    <p>Men's Collection</p>
-                    <div class="price">Rs 2,000</div>
-                    <button class="btn add-cart">Add to Cart</button>
-                </div>
-            </article>
-            <!-- ACCESSORIES: 4 PRODUCTS -->
-            <article class="product" data-category="accessories">
-                <div class="pic">
-                    <img src="images\brownhandbag.jpg"
-                         class="product-image"
-                         alt="Brown handbag">
-                </div>
-                <div class="meta">
-                    <h3>Brown Handbag</h3>
-                    <p>Accessories</p>
-                    <div class="price">Rs 1,800</div>
-                    <button class="btn add-cart">Add to Cart</button>
-                </div>
-            </article>
-
-
-            <article class="product" data-category="accessories">
-                <div class="pic">
-                    <img src="images\casualsneakers.jpg"
-                         class="product-image"
-                         alt="Casual sneakers">
-                </div>
-                <div class="meta">
-                    <h3>Casual Sneakers</h3>
-                    <p>Accessories</p>
-                    <div class="price">Rs 2,200</div>
-                    <button class="btn add-cart">Add to Cart</button>
-                </div>
-            </article>
-
-
-            <article class="product" data-category="accessories">
-                <div class="pic">
-                    <img src="images\silvernecklace.jpg"
-                         class="product-image"
-                         alt="Silver necklace">
-                </div>
-                <div class="meta">
-                    <h3>Silver Necklace</h3>
-                    <p>Accessories</p>
-                    <div class="price">Rs 750</div>
-                    <button class="btn add-cart">Add to Cart</button>
-                </div>
-            </article>
-
-
-            <article class="product" data-category="accessories">
-                <div class="pic">
-                    <img src="images\classicwristwatch.jpg"
-                         class="product-image"
-                         alt="Classic wristwatch">
-                </div>
-                <div class="meta">
-                    <h3>Classic Wristwatch</h3>
-                    <p>Accessories</p>
-                    <div class="price">Rs 1,600</div>
-                    <button class="btn add-cart">Add to Cart</button>
-                </div>
-            </article>
-
-        </section>
-
-
-        <!-- CART MESSAGE -->
-        <p class="cart-msg" id="cartMessage"></p>
-
-    </main>
-
-
-    <!-- FOOTER -->
-    <footer class="site-footer">
-        <div class="wrap foot">
-
-            <div>
-                <h2>ReWear</h2>
-                <p>Good clothes deserve a second life.</p>
-            </div>
-
-            <div>
-                <h3>Explore</h3>
-                <a href="index.html">Home</a><br>
-                <a href="shop.html">Shop</a><br>
-                <a href="women.html">Women</a><br>
-                <a href="men.html">Men</a><br>
-                <a href="accessories.html">Accessories</a>
-            </div>
-
-            <div>
-                <h3>Help</h3>
-                <a href="faqs.html">FAQs</a><br>
-                <a href="contact.html">Contact Us</a>
-            </div>
-
-            <div>
-                <h3>Reach Us</h3>
-                <p>hello@rewear.example</p>
-                <p>Karachi, Pakistan</p>
-            </div>
-
-        </div>
-    </footer>
-
-
-    <!-- JAVASCRIPT -->
-    <script>
-
-        // CATEGORY FILTER
-
-        const filterButtons = document.querySelectorAll(".chip");
-        const products = document.querySelectorAll(".product");
-
-        filterButtons.forEach(button => {
-
-            button.addEventListener("click", function() {
-
-                filterButtons.forEach(btn => {
-                    btn.classList.remove("active");
-                });
-
-                this.classList.add("active");
-
-                const selectedCategory = this.dataset.filter;
-
-                products.forEach(product => {
-
-                    if (
-                        selectedCategory === "all" ||
-                        product.dataset.category === selectedCategory
-                    ) {
-                        product.style.display = "flex";
-                    } else {
-                        product.style.display = "none";
-                    }
-
-                });
-
-            });
-
-        });
-
-
-        // ADD TO CART MESSAGE
-
-        const cartButtons = document.querySelectorAll(".add-cart");
-        const cartMessage = document.getElementById("cartMessage");
-
-        cartButtons.forEach(button => {
-
-            button.addEventListener("click", function() {
-
-                const productName =
-                    this.parentElement.querySelector("h3").textContent;
-
-                cartMessage.textContent =
-                    productName + " added to cart!";
-
-            });
-
-        });
-
-    </script>
-
+<main>
+<div class="page-title">
+  <div class="wrap">
+    <h1>Shop pre-loved clothes</h1>
+    <p>Every piece is second-hand, checked for condition and priced to be shared.</p>
+  </div>
+</div>
+
+<section>
+  <div class="wrap">
+    <div class="filters" role="group" aria-label="Filter by category">
+      <button class="chip active" data-cat="all">All</button>
+      <button class="chip" data-cat="tops">Tops</button>
+      <button class="chip" data-cat="bottoms">Bottoms</button>
+      <button class="chip" data-cat="outerwear">Outerwear</button>
+      <button class="chip" data-cat="dresses">Dresses</button>
+    </div>
+
+    <div class="products" id="products">
+      <article class="product" data-cat="tops">
+        <div class="pic" style="background:#cfe0f3">Shirt</div>
+        <h3>Blue linen shirt</h3>
+        <p class="meta">Size M &middot; Like new</p>
+        <p class="price">Rs 1,200</p>
+        <button class="btn add">Add to cart</button>
+      </article>
+      <article class="product" data-cat="tops">
+        <div class="pic" style="background:#f6e3b0">Tee</div>
+        <h3>Mustard cotton tee</h3>
+        <p class="meta">Size S &middot; Good</p>
+        <p class="price">Rs 600</p>
+        <button class="btn add">Add to cart</button>
+      </article>
+      <article class="product" data-cat="bottoms">
+        <div class="pic" style="background:#b9c7dd">Jeans</div>
+        <h3>Straight-fit denim jeans</h3>
+        <p class="meta">Size 32 &middot; Good</p>
+        <p class="price">Rs 1,800</p>
+        <button class="btn add">Add to cart</button>
+      </article>
+      <article class="product" data-cat="bottoms">
+        <div class="pic" style="background:#dcebe2">Trousers</div>
+        <h3>Sage green trousers</h3>
+        <p class="meta">Size L &middot; Like new</p>
+        <p class="price">Rs 1,500</p>
+        <button class="btn add">Add to cart</button>
+      </article>
+      <article class="product" data-cat="outerwear">
+        <div class="pic" style="background:#d9d2c5">Jacket</div>
+        <h3>Corduroy jacket</h3>
+        <p class="meta">Size M &middot; Good</p>
+        <p class="price">Rs 2,800</p>
+        <button class="btn add">Add to cart</button>
+      </article>
+      <article class="product" data-cat="outerwear">
+        <div class="pic" style="background:#c7cbd6">Coat</div>
+        <h3>Grey wool coat</h3>
+        <p class="meta">Size L &middot; Like new</p>
+        <p class="price">Rs 4,500</p>
+        <button class="btn add">Add to cart</button>
+      </article>
+      <article class="product" data-cat="dresses">
+        <div class="pic" style="background:#f3d3cf">Dress</div>
+        <h3>Floral summer dress</h3>
+        <p class="meta">Size S &middot; New with tags</p>
+        <p class="price">Rs 2,200</p>
+        <button class="btn add">Add to cart</button>
+      </article>
+      <article class="product" data-cat="dresses">
+        <div class="pic" style="background:#e1d6ee">Kurta</div>
+        <h3>Embroidered kurta</h3>
+        <p class="meta">Size M &middot; Good</p>
+        <p class="price">Rs 1,900</p>
+        <button class="btn add">Add to cart</button>
+      </article>
+    </div>
+    <p id="cartMsg" role="status" aria-live="polite" class="cart-msg"></p>
+  </div>
+</section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="foot">
+      <div><h3>ReWear</h3><p>Pre-loved clothes, ready for a second life.</p></div>
+      <div><h3>Explore</h3><ul><li><a href="index.html">Home</a></li><li><a href="shop.html">Shop</a></li><li><a href="about.html">About Us</a></li></ul></div>
+      <div><h3>Help</h3><ul><li><a href="faq.html">FAQs</a></li><li><a href="contact.html">Contact Us</a></li></ul></div>
+      <div><h3>Reach us</h3><p>hello@rewear.example<br>Karachi, Pakistan</p></div>
+    </div>
+    <p class="copy">&copy; 2026 ReWear. All rights reserved.</p>
+  </div>
+</footer>
+
+<script>
+var chips = document.querySelectorAll('.chip');
+var items = document.querySelectorAll('.product');
+chips.forEach(function (c) {
+  c.addEventListener('click', function () {
+    chips.forEach(function (x) { x.classList.remove('active'); });
+    c.classList.add('active');
+    items.forEach(function (p) {
+      p.hidden = !(c.dataset.cat === 'all' || p.dataset.cat === c.dataset.cat);
+    });
+  });
+});
+var count = 0;
+document.querySelectorAll('.add').forEach(function (b) {
+  b.addEventListener('click', function () {
+    count++;
+    var name = b.parentElement.querySelector('h3').textContent;
+    document.getElementById('cartMsg').textContent = name + ' added. Items in cart: ' + count;
+  });
+});
+</script>
 </body>
 </html>
-
-
