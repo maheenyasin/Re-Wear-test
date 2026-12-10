@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contact Us | ReWear</title>
+<meta name="description" content="ReWear is a community marketplace for buying, selling and swapping pre-loved clothes.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Fraunces:wght@600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap">
+    <a class="logo" href="index.html" aria-label="ReWear home">
+      <svg viewBox="0 0 32 32" fill="none" stroke="#1b2540" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 9a3 3 0 1 0-3-3"/><path d="M16 9v3L3 22a1.5 1.5 0 0 0 1 2.6h24a1.5 1.5 0 0 0 1-2.6L16 12"/></svg>
+      Re<span>Wear</span>
+    </a>
+    <nav aria-label="Main navigation">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="shop.html">Shop</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="contact.html" aria-current="page">Contact Us</a></li>
+        <li><a href="faq.html">FAQs</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main>
+<div class="page-title">
+  <div class="wrap">
+    <h1>Contact us</h1>
+    <p>Questions about an order, a listing or a swap? Send us a message and we will reply within two working days.</p>
+  </div>
+</div>
+
+<section>
+  <div class="wrap two">
+    <form id="contactForm" novalidate>
+      <label for="name">Your name</label>
+      <input id="name" name="name" type="text" required autocomplete="name">
+
+      <label for="email">Email address</label>
+      <input id="email" name="email" type="email" required autocomplete="email">
+
+      <label for="topic">Topic</label>
+      <select id="topic" name="topic">
+        <option>General question</option>
+        <option>Selling an item</option>
+        <option>Buying an item</option>
+        <option>Report a problem</option>
+      </select>
+
+      <label for="message">Message</label>
+      <textarea id="message" name="message" required></textarea>
+
+      <button class="btn" type="submit">Send message</button>
+      <p id="msg" role="status" aria-live="polite"></p>
+    </form>
+
+    <div class="info">
+      <h2>Other ways to reach us</h2>
+      <p><strong>Email</strong><br>hello@rewear.example</p>
+      <p><strong>Phone</strong><br>+92 300 0000000</p>
+      <p><strong>Address</strong><br>ReWear Studio, Karachi, Pakistan</p>
+      <p><strong>Hours</strong><br>Monday to Friday, 9 am to 5 pm</p>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="foot">
+      <div><h3>ReWear</h3><p>Pre-loved clothes, ready for a second life.</p></div>
+      <div><h3>Explore</h3><ul><li><a href="index.html">Home</a></li><li><a href="shop.html">Shop</a></li><li><a href="about.html">About Us</a></li></ul></div>
+      <div><h3>Help</h3><ul><li><a href="faq.html">FAQs</a></li><li><a href="contact.html">Contact Us</a></li></ul></div>
+      <div><h3>Reach us</h3><p>hello@rewear.example<br>Karachi, Pakistan</p></div>
+    </div>
+    <p class="copy">&copy; 2026 ReWear. All rights reserved.</p>
+  </div>
+</footer>
+
+<script>
+document.getElementById('contactForm').addEventListener('submit', function (e) {
+  e.preventDefault();
+  var m = document.getElementById('msg'), f = this;
+  if (!f.name.value.trim() || !/^\S+@\S+\.\S+$/.test(f.email.value) || !f.message.value.trim()) {
+    m.style.color = '#a12b2b';
+    m.textContent = 'Please enter your name, a valid email and a message.';
+    return;
+  }
+  m.style.color = '';
+  m.textContent = 'Thanks, ' + f.name.value.trim() + '. Your message has been sent.';
+  f.reset();
+});
+</script>
+</body>
+</html>

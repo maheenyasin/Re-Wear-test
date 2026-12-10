@@ -1,0 +1,41 @@
+
+/* PRODUCT IMAGES */
+
+.pic {
+    height: 220px;
+    overflow: hidden;
+    padding: 0;
+}
+
+.product-image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+/* PRODUCT DETAILS */
+
+.meta h3 {
+    margin-bottom: 8px;
+}
+
+.meta p {
+    color: #777;
+    font-size: 14px;
+}
+
+/* ACTIVE FILTER */
+
+.chip.active {
+    background-color: #33558a;
+    color: white;
+}
+
+/* CART MESSAGE */
+
+.cart-msg {
+    margin: 20px 0;
+    color: #33558a;
+    font-weight: bold;
+}

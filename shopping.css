@@ -1,0 +1,305 @@
+
+/* =================================
+   REWEAR - MEMBER 3 SHOPPING CSS
+================================= */
+
+/* PRODUCT DETAILS */
+
+.product-details {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 3rem;
+    align-items: center;
+    padding-top: 3.5rem;
+    padding-bottom: 3.5rem;
+}
+
+.detail-image {
+    background: var(--sage);
+    border-radius: 12px;
+    overflow: hidden;
+    min-height: 400px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.detail-image img {
+    width: 100%;
+    height: 400px;
+    object-fit: cover;
+}
+
+.detail-info {
+    padding: 20px;
+}
+
+.detail-info .category {
+    color: var(--denim);
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    font-size: 13px;
+}
+
+.detail-info h1 {
+    color: var(--ink);
+    font-family: 'Fraunces', serif;
+    font-size: 36px;
+    margin: 12px 0;
+}
+
+.product-price {
+    font-size: 24px;
+    font-weight: bold;
+    color: var(--denim);
+    margin: 15px 0;
+}
+
+.product-description {
+    line-height: 1.7;
+    color: var(--ink);
+    margin-bottom: 20px;
+}
+
+.product-specs {
+    border-top: 1px solid var(--line);
+    border-bottom: 1px solid var(--line);
+    padding: 15px 0;
+    margin: 20px 0;
+}
+
+.product-specs p {
+    margin: 10px 0;
+    color: var(--ink);
+}
+
+.quantity-box {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin: 20px 0;
+}
+
+.quantity-box input {
+    width: 70px;
+    padding: 10px;
+    border: 1px solid var(--line);
+    border-radius: 5px;
+}
+
+.product-buttons {
+    display: flex;
+    gap: 12px;
+    flex-wrap: wrap;
+}
+
+.product-buttons button {
+    padding: 13px 22px;
+    border: none;
+    border-radius: 5px;
+    background: var(--ink);
+    color: white;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+.product-buttons button:hover {
+    background: var(--denim);
+}
+
+#add-wishlist {
+    background: var(--denim);
+}
+
+#product-message {
+    margin-top: 15px;
+    color: var(--denim);
+    font-weight: 600;
+}
+
+
+/* WISHLIST AND CART */
+
+.shopping-page {
+    padding-top: 40px;
+    padding-bottom: 60px;
+}
+
+.page-title {
+    font-family: 'Fraunces', serif;
+    font-size: 34px;
+    color: var(--ink);
+    margin-bottom: 30px;
+}
+
+.cart-item,
+.wishlist-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    padding: 20px;
+    margin-bottom: 15px;
+    border: 1px solid var(--line);
+    border-radius: 8px;
+    background: var(--white);
+}
+
+.cart-item h3,
+.wishlist-item h3 {
+    color: var(--ink);
+    margin-bottom: 8px;
+}
+
+.cart-item p,
+.wishlist-item p {
+    color: var(--denim);
+    margin: 5px 0;
+}
+
+.remove-btn {
+    background: #a94442;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    padding: 10px 16px;
+    cursor: pointer;
+}
+
+.remove-btn:hover {
+    background: #823432;
+}
+
+.empty-message {
+    padding: 25px;
+    text-align: center;
+    color: var(--denim);
+    background: var(--mist);
+    border-radius: 8px;
+}
+
+.cart-summary {
+    margin-top: 30px;
+    padding: 20px;
+    border-top: 1px solid var(--line);
+    text-align: right;
+}
+
+.cart-summary h2 {
+    color: var(--ink);
+    margin-bottom: 20px;
+}
+
+.checkout-button {
+    display: inline-block;
+    background: var(--ink);
+    color: white;
+    text-decoration: none;
+    padding: 13px 22px;
+    border-radius: 5px;
+}
+
+.checkout-button:hover {
+    background: var(--denim);
+}
+
+
+/* CHECKOUT FORM */
+
+.checkout-form {
+    max-width: 650px;
+    margin: auto;
+    padding: 30px;
+    background: var(--white);
+    border: 1px solid var(--line);
+    border-radius: 10px;
+}
+
+.checkout-form label {
+    display: block;
+    margin: 15px 0 8px;
+    color: var(--ink);
+    font-weight: 600;
+}
+
+.checkout-form input,
+.checkout-form textarea,
+.checkout-form select {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid var(--line);
+    border-radius: 5px;
+    font-family: inherit;
+    font-size: 14px;
+}
+
+.checkout-form textarea {
+    min-height: 100px;
+    resize: vertical;
+}
+
+.checkout-form button {
+    width: 100%;
+    margin-top: 22px;
+    padding: 14px;
+    background: var(--ink);
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 15px;
+}
+
+.checkout-form button:hover {
+    background: var(--denim);
+}
+
+#checkout-message {
+    margin-top: 15px;
+    color: var(--denim);
+    text-align: center;
+    font-weight: 600;
+}
+
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 760px) {
+
+    .product-details {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .detail-image {
+        min-height: 280px;
+    }
+
+    .detail-image img {
+        height: 280px;
+    }
+
+    .detail-info {
+        padding: 10px 0;
+    }
+
+    .detail-info h1 {
+        font-size: 28px;
+    }
+
+    .cart-item,
+    .wishlist-item {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .cart-summary {
+        text-align: left;
+    }
+
+    .checkout-form {
+        padding: 20px;
+    }
+}
+
+

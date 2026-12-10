@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sell With Us | ReWear</title>
+  <meta name="description" content="Submit your pre-loved clothing details to ReWear.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Fraunces:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="information.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap">
+    <a class="logo" href="index.html" aria-label="ReWear home">
+      <svg viewBox="0 0 32 32" fill="none" stroke="#1b2540" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M16 9a3 3 0 1 0-3-3"/>
+        <path d="M16 9v3L3 22a1.5 1.5 0 0 0 1 2.6h24a1.5 1.5 0 0 0 1-2.6L16 12"/>
+      </svg>
+      Re<span>Wear</span>
+    </a>
+    <nav aria-label="Main navigation">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="shop.html">Shop</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="contact.html">Contact Us</a></li>
+        <li><a href="faq.html">FAQs</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+<main>
+<section class="page-title">
+  <div class="wrap">
+    <p class="eyebrow">Give your wardrobe a new purpose</p>
+    <h1>Sell With Us</h1>
+    <p>List your pre-loved clothes on ReWear and help someone discover their next favourite piece.</p>
+  </div>
+</section>
+
+<section class="content-section">
+  <div class="wrap two sell-layout">
+    <div class="info-panel">
+      <h2>Turn pre-loved into re-loved</h2>
+      <p>Have clothes in good condition that you no longer wear? Share a few details and our team can review your listing.</p>
+      <div class="mini-card"><span class="step-number">01</span><div><h3>Tell us about your item</h3><p>Add the product name, category, size, condition and asking price.</p></div></div>
+      <div class="mini-card"><span class="step-number">02</span><div><h3>Submit your listing</h3><p>Send the form for review. Make sure your details are accurate.</p></div></div>
+      <div class="mini-card"><span class="step-number">03</span><div><h3>Give it a second life</h3><p>Once approved, your item can be listed for the ReWear community.</p></div></div>
+      <p class="small-note">Demo project: this form demonstrates product submission and does not upload files to a live marketplace.</p>
+    </div>
+
+    <form id="sellForm" class="rw-form" novalidate>
+      <h2>Product information</h2>
+      <p class="form-intro">Fields marked with * are required.</p>
+
+      <label for="sellerName">Your name *</label>
+      <input id="sellerName" name="sellerName" type="text" placeholder="Enter your full name" required minlength="2">
+
+      <label for="sellerEmail">Email address *</label>
+      <input id="sellerEmail" name="sellerEmail" type="email" placeholder="name@example.com" required>
+
+      <label for="productName">Product name *</label>
+      <input id="productName" name="productName" type="text" placeholder="e.g. Blue denim jacket" required minlength="3">
+
+      <div class="form-row">
+        <div>
+          <label for="category">Category *</label>
+          <select id="category" name="category" required>
+            <option value="">Choose category</option>
+            <option>Women</option><option>Men</option><option>Accessories</option>
+          </select>
+        </div>
+        <div>
+          <label for="size">Size *</label>
+          <select id="size" name="size" required>
+            <option value="">Choose size</option>
+            <option>XS</option><option>S</option><option>M</option><option>L</option><option>XL</option><option>Free Size</option>
+          </select>
+        </div>
+      </div>
+
+      <label for="condition">Item condition *</label>
+      <select id="condition" name="condition" required>
+        <option value="">Select condition</option>
+        <option>Like new</option><option>Excellent</option><option>Good</option>
+      </select>
+
+      <label for="price">Asking price (PKR) *</label>
+      <input id="price" name="price" type="number" min="1" step="1" placeholder="e.g. 2500" required>
+
+      <label for="description">Product description *</label>
+      <textarea id="description" name="description" placeholder="Describe the colour, brand, fit and any signs of wear..." required minlength="15"></textarea>
+
+      <label for="photo">Product photo (optional)</label>
+      <input id="photo" name="photo" type="file" accept="image/*">
+      <p class="field-hint">For this class demo, the selected photo is not uploaded or stored.</p>
+
+      <label class="check-label"><input type="checkbox" id="accuracy" required> I confirm that the product details are accurate. *</label>
+      <button class="btn" type="submit">Submit Product</button>
+      <p id="sellMsg" class="form-message" role="status" aria-live="polite"></p>
+    </form>
+  </div>
+</section>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="foot">
+      <div><h3>ReWear</h3><p>Good clothes deserve a second life.</p></div>
+      <div>
+        <h3>Explore</h3>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="shop.html">Shop</a></li>
+          <li><a href="women.html">Women</a></li>
+          <li><a href="men.html">Men</a></li>
+          <li><a href="accessories.html">Accessories</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Help</h3>
+        <ul>
+          <li><a href="faq.html">FAQs</a></li>
+          <li><a href="contact.html">Contact Us</a></li>
+          <li><a href="shipping.html">Shipping</a></li>
+          <li><a href="returns.html">Returns & Exchanges</a></li>
+        </ul>
+      </div>
+      <div><h3>Reach Us</h3><p>hello@rewear.example</p><p>Karachi, Pakistan</p></div>
+    </div>
+    <p class="copy">&copy; 2026 ReWear. All rights reserved.</p>
+  </div>
+</footer>
+<script src="information.js" defer></script>
+</body>
+</html>
