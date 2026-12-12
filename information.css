@@ -1,0 +1,166 @@
+/* ReWear Member 4 - additional page styles
+   Uses the shared colour variables and base styles from style.css. */
+
+.eyebrow {
+  color: var(--denim);
+  font-size: .82rem;
+  font-weight: 700;
+  letter-spacing: .11em;
+  text-transform: uppercase;
+  margin-bottom: .55rem;
+}
+.page-title .eyebrow { color: var(--denim); }
+.content-section { padding: 3rem 0 4rem; }
+.content-section > .wrap > p { margin-bottom: 1rem; }
+.info-panel {
+  background: var(--white);
+  border: 1px solid var(--line);
+  border-radius: 8px 24px 8px 24px;
+  padding: 1.6rem;
+}
+.info-panel h2 { margin-bottom: .8rem; }
+.sell-layout { align-items: start; }
+.sell-layout .info-panel { margin-bottom: 1.2rem; }
+.mini-card {
+  display: flex;
+  align-items: flex-start;
+  gap: 1rem;
+  padding: 1rem 0;
+  border-bottom: 1px solid var(--line);
+}
+.mini-card:last-of-type { border-bottom: 0; }
+.mini-card p { font-size: .96rem; }
+.step-number, .icon-circle {
+  flex: 0 0 42px;
+  width: 42px;
+  height: 42px;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  background: var(--sage);
+  color: var(--ink);
+  font-weight: 700;
+}
+.small-note, .field-hint {
+  color: #59647b;
+  font-size: .88rem;
+  margin-top: .9rem;
+}
+.rw-form { box-shadow: 0 12px 30px rgba(27,37,64,.06); }
+.rw-form h2 { margin-bottom: .25rem; }
+.form-intro { color: #59647b; font-size: .9rem; margin-bottom: .5rem; }
+.rw-form label { margin-top: .9rem; }
+.rw-form input[type="file"] { padding: .55rem; }
+.form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; }
+.form-row > div { min-width: 0; }
+.check-label {
+  display: flex !important;
+  align-items: flex-start;
+  gap: .6rem;
+  font-weight: 500 !important;
+  font-size: .94rem;
+}
+.check-label input { width: auto; margin-top: .45rem; }
+.form-message { min-height: 1.5rem; color: var(--denim); font-weight: 700; }
+.notice {
+  padding: 1rem 1.2rem;
+  margin-bottom: 1.7rem;
+  border-left: 5px solid var(--thread);
+  border-radius: 8px;
+  background: #fff8e6;
+}
+.shipping-grid { margin-bottom: 2.5rem; }
+.shipping-grid .item { min-height: 210px; }
+.icon-circle { margin-bottom: 1rem; }
+.shipping-details { align-items: stretch; margin-bottom: 2.7rem; }
+.soft-panel { background: var(--sage); }
+.soft-panel .btn { margin-top: 1rem; }
+.detail-line {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: .8rem 0;
+  border-bottom: 1px solid var(--line);
+}
+.detail-line:last-child { border-bottom: 0; }
+.detail-line strong { text-align: right; }
+.faq-stack { max-width: 850px; margin: 2.5rem auto 0; }
+.faq-stack h2 { margin-bottom: 1rem; }
+.policy-highlight {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+  margin: 1.5rem 0 2rem;
+}
+.policy-highlight > div {
+  padding: 1.5rem;
+  background: var(--denim);
+  color: var(--white);
+  border-radius: 8px 24px 8px 24px;
+}
+.policy-highlight .eyebrow { color: #ffe08a; }
+.policy-highlight strong {
+  display: block;
+  font: 700 2.3rem/1.2 var(--serif);
+  margin: .25rem 0;
+}
+.policy-columns { align-items: stretch; margin-bottom: 1.5rem; }
+.check-list { padding-left: 1.2rem; }
+.check-list li { padding: .35rem 0 .35rem .2rem; }
+.cross-list li::marker { color: #a14c43; }
+.return-steps { margin-top: 1.5rem; }
+.number-list { padding-left: 1.4rem; margin: .8rem 0 1.2rem; }
+.number-list li { padding: .35rem 0 .35rem .25rem; }
+.confirmation-wrap { max-width: 820px; }
+.confirmation-card {
+  text-align: center;
+  background: var(--white);
+  border: 1px solid var(--line);
+  border-radius: 10px 30px 10px 30px;
+  padding: clamp(1.5rem, 5vw, 3.2rem);
+  box-shadow: 0 14px 35px rgba(27,37,64,.07);
+}
+.confirmation-card h2 { margin-bottom: .8rem; }
+.confirmation-card > p { margin-left: auto; margin-right: auto; }
+.success-mark {
+  width: 64px;
+  height: 64px;
+  display: grid;
+  place-items: center;
+  margin: 0 auto 1rem;
+  border-radius: 50%;
+  background: var(--sage);
+  color: var(--ink);
+  font-size: 2rem;
+  font-weight: 700;
+}
+.order-reference {
+  display: flex;
+  flex-direction: column;
+  gap: .15rem;
+  max-width: 320px;
+  margin: 1.5rem auto;
+  padding: 1rem;
+  background: var(--mist);
+  border: 1px dashed var(--denim);
+  border-radius: 10px;
+}
+.order-reference span { font-size: .85rem; color: #59647b; }
+.order-reference strong { font-size: 1.25rem; letter-spacing: .04em; }
+.confirmation-actions {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 1rem;
+  margin-top: 1.5rem;
+}
+.text-link { font-weight: 700; }
+.next-panel { margin-top: 1.5rem; }
+.next-panel p + p { margin-top: .7rem; }
+
+@media (max-width: 760px) {
+  .form-row, .policy-highlight { grid-template-columns: 1fr; }
+  .detail-line { align-items: flex-start; }
+  .confirmation-actions { flex-direction: column; }
+}
