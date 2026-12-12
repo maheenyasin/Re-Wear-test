@@ -125,12 +125,6 @@
     padding-bottom: 60px;
 }
 
-.page-title {
-    font-family: 'Fraunces', serif;
-    font-size: 34px;
-    color: var(--ink);
-    margin-bottom: 30px;
-}
 
 .cart-item,
 .wishlist-item {
@@ -303,3 +297,9 @@
 }
 
 
+
+/* Match the buttons on the rest of the site */
+.product-buttons button,.checkout-button,.checkout-form button,.remove-btn{border:2px solid var(--ink);border-radius:999px;background:var(--thread);color:var(--ink);font-weight:700}
+.product-buttons button:hover,.checkout-button:hover,.checkout-form button:hover,.remove-btn:hover{background:var(--ink);color:var(--white)}
+.cart-item,.wishlist-item{border-radius:6px 24px 6px 24px}
+.product-buttons #add-wishlist{background:var(--white)} .product-buttons #add-wishlist:hover{background:var(--ink)}

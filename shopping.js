@@ -263,6 +263,12 @@ if (checkoutForm) {
 
         localStorage.removeItem("cart");
 
+        sessionStorage.setItem("rewearDemoOrder", JSON.stringify({
+            reference: "RW-" + Date.now().toString().slice(-6),
+            name: document.getElementById("full-name").value.trim()
+        }));
+        window.location.href = "confirmation.html";
+
         checkoutForm.reset();
 
     });

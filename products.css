@@ -39,3 +39,6 @@
     color: #33558a;
     font-weight: bold;
 }
+
+/* Wishlist button under Add to Cart */
+.product .wishlist-btn{margin-top:8px}

@@ -1,3 +1,4 @@
+
 :root{
   --ink:#1b2540; --denim:#33558a; --thread:#f0b429; --mist:#f5f7fa;
   --sage:#dcebe2; --line:#d5dbe6; --white:#fff;
@@ -98,3 +99,13 @@ details p{padding:0 1.2rem 1.2rem}
 .price{font-weight:700;font-size:1.15rem;margin:.4rem 0 .9rem}
 .product .btn{margin-top:auto;padding:.55rem 1rem;font-size:.95rem}
 .cart-msg{margin-top:1.5rem;font-weight:700;color:var(--denim)}
+/* Return icon in header */
+nav a.nav-return{display:flex;align-items:center;gap:.35rem}
+.nav-icon{width:18px;height:18px}
+.shop-body{padding-top:2.5rem;padding-bottom:3.5rem}
+.shop-body section{padding:0}
+
+/* Fit all header links on one line */
+.site-header .wrap{max-width:1240px}
+nav ul{gap:.1rem}
+nav a{padding:.45rem .7rem;font-size:.98rem;white-space:nowrap}
